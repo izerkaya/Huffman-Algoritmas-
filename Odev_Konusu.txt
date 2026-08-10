@@ -1,0 +1,5 @@
+1-Girilen Metindeki Harflerin Frekanslarını Bul ve Sırala
+2-Huffman Algoritmasına Göre Ağaç Tasarla
+3-Harflerin Temsil Bitlerini Bul ve TXT Dosyasına Yaz
+4-Ağaç Yapısını TXT Dosyasına Yaz
+5-Ağaç Yapısı Üzerinde Preorder Dolaş ve TXT Dosyasına Yaz

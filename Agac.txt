@@ -1,0 +1,15 @@
+Agac Deger : 34 - Sag Cocugu : Var - Sag Cocuk Degeri : Yeni Bir Dal - Sol Cocugu : Var - Sol Cocuk Degeri : Yeni Bir Dal
+Agac Deger : 15 - Sag Cocugu : Var - Sag Cocuk Degeri : Yeni Bir Dal - Sol Cocugu : Var - Sol Cocuk Degeri : Yeni Bir Dal
+Agac Deger : 7 - Sag Cocugu : Var - Sag Cocuk Degeri : A - Sol Cocugu : Var - Sol Cocuk Degeri : Yeni Bir Dal
+Agac Deger : 3 - Sag Cocugu : Var - Sag Cocuk Degeri : M - Sol Cocugu : Var - Sol Cocuk Degeri : T
+Agac Deger : 8 - Sag Cocugu : Var - Sag Cocuk Degeri : _ - Sol Cocugu : Var - Sol Cocuk Degeri : Yeni Bir Dal
+Agac Deger : 4 - Sag Cocugu : Var - Sag Cocuk Degeri : U - Sol Cocugu : Var - Sol Cocuk Degeri : O
+Agac Deger : 19 - Sag Cocugu : Var - Sag Cocuk Degeri : Yeni Bir Dal - Sol Cocugu : Var - Sol Cocuk Degeri : Yeni Bir Dal
+Agac Deger : 8 - Sag Cocugu : Var - Sag Cocuk Degeri : Yeni Bir Dal - Sol Cocugu : Var - Sol Cocuk Degeri : Yeni Bir Dal
+Agac Deger : 4 - Sag Cocugu : Var - Sag Cocuk Degeri : N - Sol Cocugu : Var - Sol Cocuk Degeri : I
+Agac Deger : 4 - Sag Cocugu : Var - Sag Cocuk Degeri : K - Sol Cocugu : Var - Sol Cocuk Degeri : Yeni Bir Dal
+Agac Deger : 2 - Sag Cocugu : Var - Sag Cocuk Degeri : S - Sol Cocugu : Var - Sol Cocuk Degeri : D
+Agac Deger : 11 - Sag Cocugu : Var - Sag Cocuk Degeri : Yeni Bir Dal - Sol Cocugu : Var - Sol Cocuk Degeri : Yeni Bir Dal
+Agac Deger : 5 - Sag Cocugu : Var - Sag Cocuk Degeri : Y - Sol Cocugu : Var - Sol Cocuk Degeri : Yeni Bir Dal
+Agac Deger : 2 - Sag Cocugu : Var - Sag Cocuk Degeri : C - Sol Cocugu : Var - Sol Cocuk Degeri : G
+Agac Deger : 6 - Sag Cocugu : Var - Sag Cocuk Degeri : E - Sol Cocugu : Var - Sol Cocuk Degeri : R

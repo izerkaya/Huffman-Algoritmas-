@@ -1,0 +1,16 @@
+Harf : A --> Bit : 001  
+Harf : M --> Bit : 0001 
+Harf : T --> Bit : 0000 
+Harf : _ --> Bit : 011  
+Harf : U --> Bit : 0101 
+Harf : O --> Bit : 0100 
+Harf : N --> Bit : 1001 
+Harf : I --> Bit : 1000 
+Harf : K --> Bit : 1011 
+Harf : S --> Bit : 10101
+Harf : D --> Bit : 10100
+Harf : Y --> Bit : 1101 
+Harf : C --> Bit : 11001
+Harf : G --> Bit : 11000
+Harf : E --> Bit : 1111 
+Harf : R --> Bit : 1110 
